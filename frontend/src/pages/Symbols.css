@@ -1,0 +1,100 @@
+.symbols-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.search-input {
+  background: #141414;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  color: #e0e0e0;
+  font-size: 0.95rem;
+  width: 100%;
+  max-width: 400px;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #7c6fcd;
+}
+
+.category-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.filter-btn {
+  background: #1a1a1a;
+  color: #888;
+  border: 1px solid #2a2a2a;
+  border-radius: 20px;
+  padding: 0.3rem 0.9rem;
+  font-size: 0.85rem;
+}
+
+.filter-btn:hover {
+  border-color: #7c6fcd;
+  color: #ccc;
+}
+
+.filter-btn.active {
+  background: #2a2040;
+  color: #a090e0;
+  border-color: #7c6fcd;
+}
+
+.symbols-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.symbol-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: border-color 0.2s;
+}
+
+.symbol-card:hover {
+  border-color: #7c6fcd;
+}
+
+.symbol-card-header {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.symbol-cat-badge {
+  background: #2a2040;
+  color: #a090e0;
+  padding: 0.15rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+}
+
+.symbol-card-name {
+  font-size: 1.05rem;
+  color: #e0d6ff;
+  font-weight: 500;
+}
+
+.symbol-card-aliases {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.symbol-card-desc {
+  font-size: 0.85rem;
+  color: #888;
+  line-height: 1.5;
+}
+
+.loading-text {
+  color: #666;
+  font-size: 0.9rem;
+}

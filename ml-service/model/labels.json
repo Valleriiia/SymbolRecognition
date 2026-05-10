@@ -1,0 +1,442 @@
+[
+  {
+    "id": "alchemy_air",
+    "name": "Air",
+    "category": "alchemy"
+  },
+  {
+    "id": "alchemy_earth",
+    "name": "Earth",
+    "category": "alchemy"
+  },
+  {
+    "id": "alchemy_fire",
+    "name": "Fire",
+    "category": "alchemy"
+  },
+  {
+    "id": "alchemy_gold",
+    "name": "Gold",
+    "category": "alchemy"
+  },
+  {
+    "id": "alchemy_iron",
+    "name": "Iron",
+    "category": "alchemy"
+  },
+  {
+    "id": "alchemy_mercury",
+    "name": "Mercury",
+    "category": "alchemy"
+  },
+  {
+    "id": "alchemy_salt",
+    "name": "Salt",
+    "category": "alchemy"
+  },
+  {
+    "id": "alchemy_silver",
+    "name": "Silver",
+    "category": "alchemy"
+  },
+  {
+    "id": "alchemy_sulfur",
+    "name": "Sulfur",
+    "category": "alchemy"
+  },
+  {
+    "id": "alchemy_water",
+    "name": "Water",
+    "category": "alchemy"
+  },
+  {
+    "id": "demonic_amaymon",
+    "name": "Amaymon",
+    "category": "demonic"
+  },
+  {
+    "id": "demonic_asmodeus",
+    "name": "Asmodeus",
+    "category": "demonic"
+  },
+  {
+    "id": "demonic_astaroth",
+    "name": "Astaroth",
+    "category": "demonic"
+  },
+  {
+    "id": "demonic_baal",
+    "name": "Baal",
+    "category": "demonic"
+  },
+  {
+    "id": "demonic_beelzebub",
+    "name": "Beelzebub",
+    "category": "demonic"
+  },
+  {
+    "id": "demonic_leviathan",
+    "name": "Leviathan",
+    "category": "demonic"
+  },
+  {
+    "id": "demonic_lilith",
+    "name": "Lilith",
+    "category": "demonic"
+  },
+  {
+    "id": "demonic_lucifer",
+    "name": "Lucifer",
+    "category": "demonic"
+  },
+  {
+    "id": "demonic_moloch",
+    "name": "Moloch",
+    "category": "demonic"
+  },
+  {
+    "id": "demonic_samael",
+    "name": "Samael",
+    "category": "demonic"
+  },
+  {
+    "id": "demonic_satan_seal",
+    "name": "Satan Seal",
+    "category": "demonic"
+  },
+  {
+    "id": "egyptian_ankh",
+    "name": "Ankh",
+    "category": "egyptian"
+  },
+  {
+    "id": "egyptian_cartouche",
+    "name": "Cartouche",
+    "category": "egyptian"
+  },
+  {
+    "id": "egyptian_djed",
+    "name": "Djed",
+    "category": "egyptian"
+  },
+  {
+    "id": "egyptian_eye_of_horus",
+    "name": "Eye Of Horus",
+    "category": "egyptian"
+  },
+  {
+    "id": "egyptian_scarab",
+    "name": "Scarab",
+    "category": "egyptian"
+  },
+  {
+    "id": "geometric_arrow",
+    "name": "Arrow",
+    "category": "geometric"
+  },
+  {
+    "id": "geometric_circle",
+    "name": "Circle",
+    "category": "geometric"
+  },
+  {
+    "id": "geometric_cross",
+    "name": "Cross",
+    "category": "geometric"
+  },
+  {
+    "id": "geometric_diamond",
+    "name": "Diamond",
+    "category": "geometric"
+  },
+  {
+    "id": "geometric_hexagon",
+    "name": "Hexagon",
+    "category": "geometric"
+  },
+  {
+    "id": "geometric_infinity",
+    "name": "Infinity",
+    "category": "geometric"
+  },
+  {
+    "id": "geometric_pentagon",
+    "name": "Pentagon",
+    "category": "geometric"
+  },
+  {
+    "id": "geometric_spiral",
+    "name": "Spiral",
+    "category": "geometric"
+  },
+  {
+    "id": "geometric_square",
+    "name": "Square",
+    "category": "geometric"
+  },
+  {
+    "id": "occult_all_seeing_eye",
+    "name": "All Seeing Eye",
+    "category": "occult"
+  },
+  {
+    "id": "occult_chaos_star",
+    "name": "Chaos Star",
+    "category": "occult"
+  },
+  {
+    "id": "occult_pentacle",
+    "name": "Pentacle",
+    "category": "occult"
+  },
+  {
+    "id": "occult_pentagram",
+    "name": "Pentagram",
+    "category": "occult"
+  },
+  {
+    "id": "religious_crescent",
+    "name": "Crescent",
+    "category": "religious"
+  },
+  {
+    "id": "religious_dharma_wheel",
+    "name": "Dharma Wheel",
+    "category": "religious"
+  },
+  {
+    "id": "religious_latin_cross",
+    "name": "Latin Cross",
+    "category": "religious"
+  },
+  {
+    "id": "religious_om",
+    "name": "Om",
+    "category": "religious"
+  },
+  {
+    "id": "religious_orthodox_cross",
+    "name": "Orthodox Cross",
+    "category": "religious"
+  },
+  {
+    "id": "religious_star_of_david",
+    "name": "Star Of David",
+    "category": "religious"
+  },
+  {
+    "id": "religious_yin_yang",
+    "name": "Yin Yang",
+    "category": "religious"
+  },
+  {
+    "id": "rune_algiz",
+    "name": "Algiz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_ansuz",
+    "name": "Ansuz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_berkano",
+    "name": "Berkano",
+    "category": "rune"
+  },
+  {
+    "id": "rune_dagaz",
+    "name": "Dagaz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_ehwaz",
+    "name": "Ehwaz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_eihwaz",
+    "name": "Eihwaz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_fehu",
+    "name": "Fehu",
+    "category": "rune"
+  },
+  {
+    "id": "rune_gebo",
+    "name": "Gebo",
+    "category": "rune"
+  },
+  {
+    "id": "rune_hagalaz",
+    "name": "Hagalaz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_ingwaz",
+    "name": "Ingwaz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_isa",
+    "name": "Isa",
+    "category": "rune"
+  },
+  {
+    "id": "rune_jera",
+    "name": "Jera",
+    "category": "rune"
+  },
+  {
+    "id": "rune_kenaz",
+    "name": "Kenaz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_laguz",
+    "name": "Laguz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_mannaz",
+    "name": "Mannaz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_nauthiz",
+    "name": "Nauthiz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_othalan",
+    "name": "Othalan",
+    "category": "rune"
+  },
+  {
+    "id": "rune_perthro",
+    "name": "Perthro",
+    "category": "rune"
+  },
+  {
+    "id": "rune_raido",
+    "name": "Raido",
+    "category": "rune"
+  },
+  {
+    "id": "rune_sowilo",
+    "name": "Sowilo",
+    "category": "rune"
+  },
+  {
+    "id": "rune_thurisaz",
+    "name": "Thurisaz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_tiwaz",
+    "name": "Tiwaz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_uruz",
+    "name": "Uruz",
+    "category": "rune"
+  },
+  {
+    "id": "rune_wunjo",
+    "name": "Wunjo",
+    "category": "rune"
+  },
+  {
+    "id": "slavic_kolovrat",
+    "name": "Kolovrat",
+    "category": "slavic"
+  },
+  {
+    "id": "slavic_lada",
+    "name": "Lada",
+    "category": "slavic"
+  },
+  {
+    "id": "slavic_molvinets",
+    "name": "Molvinets",
+    "category": "slavic"
+  },
+  {
+    "id": "slavic_perun_flower",
+    "name": "Perun Flower",
+    "category": "slavic"
+  },
+  {
+    "id": "slavic_svetovid",
+    "name": "Svetovid",
+    "category": "slavic"
+  },
+  {
+    "id": "slavic_triglav",
+    "name": "Triglav",
+    "category": "slavic"
+  },
+  {
+    "id": "zodiac_aquarius",
+    "name": "Aquarius",
+    "category": "zodiac"
+  },
+  {
+    "id": "zodiac_aries",
+    "name": "Aries",
+    "category": "zodiac"
+  },
+  {
+    "id": "zodiac_cancer",
+    "name": "Cancer",
+    "category": "zodiac"
+  },
+  {
+    "id": "zodiac_capricorn",
+    "name": "Capricorn",
+    "category": "zodiac"
+  },
+  {
+    "id": "zodiac_gemini",
+    "name": "Gemini",
+    "category": "zodiac"
+  },
+  {
+    "id": "zodiac_leo",
+    "name": "Leo",
+    "category": "zodiac"
+  },
+  {
+    "id": "zodiac_libra",
+    "name": "Libra",
+    "category": "zodiac"
+  },
+  {
+    "id": "zodiac_pisces",
+    "name": "Pisces",
+    "category": "zodiac"
+  },
+  {
+    "id": "zodiac_sagittarius",
+    "name": "Sagittarius",
+    "category": "zodiac"
+  },
+  {
+    "id": "zodiac_scorpio",
+    "name": "Scorpio",
+    "category": "zodiac"
+  },
+  {
+    "id": "zodiac_taurus",
+    "name": "Taurus",
+    "category": "zodiac"
+  },
+  {
+    "id": "zodiac_virgo",
+    "name": "Virgo",
+    "category": "zodiac"
+  }
+]

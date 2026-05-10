@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.venv/
+*.egg
+
+# TensorFlow / ML
+*.h5
+*.pb
+*.onnx
+saved_model/
+model-training/__pycache__/
+model-training/training_history.png
+
+# Dataset
+dataset/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backend uploads
+backend/uploads/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Database
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Logs
+logs/
+*.log
+
+# Debug
+ml-service/debug_canvas.png
+ml-service/test_rune.png
+model-training/test.py
